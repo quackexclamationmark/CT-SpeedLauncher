@@ -36,9 +36,111 @@
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/702153857067648084"
     ],
 
-        "1.10.0": [
+        "1.10.17": [
         "manifest: 235745312197097650",
         "title: Race Mode Added",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/705528385946782890"
+    ],
+
+        "1.8.6": [
+        "manifest: 2564921531254078552",
+        "title: 1.8.6",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/6947454238666848123"
+    ],
+
+        "1.8.5": [
+        "manifest: 7873881924675683582",
+        "title: 1.8.5",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4593197346650989051"
+    ],
+
+        "1.8.4": [
+        "manifest: 7529910261403264956",
+        "title: 1.8.4",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4606707511976656412"
+    ],
+
+    "1.8.3": [
+        "manifest: 8384878949016683834",
+        "title: 1.8.3",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4247539099365908721"
+    ],
+
+    "1.8.2bis": [
+        "manifest: 4084221608861686633",
+        "title: 1.8.2 With A Random Fix?",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4247539099358842053"
+    ],
+
+    "1.8.2": [
+        "manifest: 5095074367973148423",
+        "title: 1.8.2",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4247539099358842053"
+    ],
+
+    "1.8.1": [
+        "manifest: 8130494648758969804",
+        "title: 1.8.1",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4247539099358066340"
+    ],
+
+    "1.8.0": [
+        "manifest: 3504791158887589531",
+        "title: 3,2,1 Go! Update",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4247539099344022762"
+    ],
+
+    "1.7.9": [
+        "manifest: 7551177454276028508",
+        "title: Secondary Jump Input Update",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4247539099337338727"
+    ],
+
+    "1.7.8": [
+        "manifest: 1899995266958199423",
+        "title: Localizations And SRC Board Update",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4247539099326032604"
+    ],
+
+    "1.7.7": [
+        "manifest: 6707362060593132586",
+        "title: 1.7.7",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4247539099315568292"
+    ],
+
+    "1.7.6": [
+        "manifest: 7435695034227135616",
+        "title: New Quality Settings Update",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4184488070320586736"
+    ],
+
+    "1.7.5": [
+        "manifest: 7435695034227135616",
+        "title: New Quality Settings Update",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4184488070320586736"
+    ],
+
+    "1.7.4": [
+        "manifest: 7107468452367607358",
+        "title: No Patch Note :(",
+        "link:"
+    ],
+
+    "1.7.3": [
+        "manifest: 4618626602480052214",
+        "title: No Patch Note :(",
+        "link:"
+    ],
+
+    "1.7.2": [
+        "manifest: 787224522499008848",
+        "title: No Patch Note :(",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4184488070299284024"
+    ],
+
+    "1.7.1": [
+        "manifest: 8354325861608905496",
+        "title: Game Release!",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/4184488070299010238"
     ]
 }
