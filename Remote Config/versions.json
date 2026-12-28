@@ -11,4 +11,10 @@
         "title: New Map Update",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/719049969795862121",
     ]
+
+        "1.12.8": [
+        "manifest: 261629241168403250",
+        "title: Before B-Hop Bug",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/684145170657052042",
+    ]
 }
