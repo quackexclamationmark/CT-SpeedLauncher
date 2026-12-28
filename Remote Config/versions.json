@@ -25,8 +25,20 @@
     ],
 
         "1.11.1": [
-        "manifest: 684142629662759312",
+        "manifest: 1943577767171951932",
         "title: New Skins For Halloween",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/684142629662759312"
+    ],
+
+        "1.10.19": [
+        "manifest: 7557936190977295836",
+        "title: Hotfix 1.10.19",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/702153857067648084"
+    ],
+
+        "1.10.0": [
+        "manifest: 235745312197097650",
+        "title: Race Mode Added",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/705528385946782890"
     ]
 }
