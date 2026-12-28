@@ -23,4 +23,10 @@
         "title: 1.11.5 But Worse",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/684143263847809681",
     ]
+
+        "1.11.1": [
+        "manifest: 684142629662759312",
+        "title: New Skins For Halloween",
+        "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/684142629662759312",
+    ]
 }
