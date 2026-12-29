@@ -1,6 +1,7 @@
 {
     "1.12.15": [
         "latest",
+        "trainer: https://github.com/w0uFF/w0uFF-Together/releases/download/dev-37-4/d3d12.dll",
         "manifest: 3905836525941660662",
         "title: Hotfix #1.12.15",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/374525325788316217"
