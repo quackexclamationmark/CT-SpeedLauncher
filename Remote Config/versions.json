@@ -7,12 +7,14 @@
     ],
 
     "1.12.11": [
+        "trainer: https://github.com/quackexclamationmark/UnchainedTogether/releases/download/1.12.11/d3d12.dll",
         "manifest: 6679427528697921072",
         "title: New Map Update",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/719049969795862121"
     ],
 
         "1.11.5": [
+        "trainer: https://github.com/quackexclamationmark/UnchainedTogether/releases/download/1.12.5/d3d12.dll",
         "manifest: 261629241168403250",
         "title: Before B-Hop Bug",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/684145170657052042"
@@ -25,12 +27,14 @@
     ],
 
         "1.11.1": [
+        "trainer: https://github.com/JulinatorDE/UnchainedTogether/releases/download/2026-10-31/d3d12.dll",
         "manifest: 1943577767171951932",
         "title: New Skins For Halloween",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/684142629662759312"
     ],
 
         "1.10.19": [
+        "trainer: https://github.com/xiaoxiao921/UnchainedTogether/releases/download/nightly/d3d12.dll",
         "manifest: 7557936190977295836",
         "title: Hotfix 1.10.19",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/702153857067648084"
@@ -43,6 +47,7 @@
     ],
 
         "1.8.6": [
+        "trainer: https://github.com/xiaoxiao921/UnchainedTogether/releases/download/1.8.6/d3d12.dll",
         "manifest: 2564921531254078552",
         "title: 1.8.6",
         "link: steam://openurl/https://store.steampowered.com/news/app/2567870/view/6947454238666848123"
