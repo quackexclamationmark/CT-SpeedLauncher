@@ -1,0 +1,123 @@
+{
+
+  "[FLY]": {
+    "camera_pitch": true,
+    "fly_enabled": true,
+    "hold_to_activate": false,
+    "scroll_adjustment": true,
+    "speed": 1800.0
+  },
+
+  "[GHOSTS]": {
+    "auto_best": false,
+    "auto_play": false,
+    "auto_record": true,
+    "cancel_on_assist": false,
+    "compatible_only": true,
+    "height_hud": false,
+    "limit": 16,
+    "minimum_run_to_save": {
+      "minimum_duration_minutes": 2,
+      "minimum_height_m": 100,
+      "mode": "off"
+    },
+    "native_model": true,
+    "opacity": 0.8199999928474426,
+    "playback_limit": 16,
+    "race_cards": false,
+    "selected": []
+  },
+
+  "[HITBOX]": {
+    "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "draw_hitbox": false,
+    "enabled": false,
+    "foot_position": false,
+    "proximity_based": false,
+    "radius": 200.0,
+    "segments": 32
+  },
+
+  "[HOTKEYS]": {
+    "fly": 78,
+    "free_camera": 118,
+    "repeat_checkpoint": 119,
+    "reset_timer": 34,
+    "save_position": 90,
+    "split": 33,
+    "teleport_to_saved_position": 81
+  },
+
+  "[HUD]": {
+    "coordinates": false,
+    "input_overlay": false,
+    "layout": {
+      "coordinates": {
+        "custom": false,
+        "horizontal": 0,
+        "vertical": 0
+      },
+      "ghost_height": {
+        "custom": false,
+        "horizontal": 100,
+        "vertical": 100
+      },
+      "input_overlay": {
+        "custom": false,
+        "horizontal": 97,
+        "vertical": 86
+      },
+      "race_cards": {
+        "custom": false,
+        "horizontal": 0,
+        "vertical": 45
+      },
+      "race_height_minimap": {
+        "custom": false,
+        "horizontal": 100,
+        "vertical": 10
+      },
+      "timer": {
+        "custom": false,
+        "horizontal": 0,
+        "vertical": 25
+      }
+    },
+    "race_height_minimap": false,
+    "splits": true,
+    "timer": false
+  },
+
+  "[RACE]": {
+    "duration_seconds": 0,
+    "native_race_unlock": false
+  },
+
+  "[RESET]": {
+    "behavior": 2
+  },
+
+  "[TELEMETRY]": {
+    "detailed_capture": true
+  },
+
+  "[TRAINING]": {
+    "free_camera_enabled": false,
+    "teleport_enabled": true
+  },
+  "name": "CoolSpeedrunProfile",
+  "save_both_timing_methods": true,
+  "schema_version": 1,
+  "splits_auto": true,
+  "splits_auto_save": true,
+  "splits_map": "L_Game02",
+  "splits_match_corporate": true,
+  "splits_match_legacy": false,
+  "splits_path": "",
+  "timing_rta": true
+}
