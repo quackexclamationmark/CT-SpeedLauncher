@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -7,12 +9,15 @@ public class RectScaleOnHover : MonoBehaviour, IPointerEnterHandler, IPointerExi
     [SerializeField] private float increaseX = 0.1f;
     [SerializeField] private float increaseY = 0.1f;
     [SerializeField] private float speed = 12f;
+    [SerializeField] private bool keepTextSize = false;
 
     private RectTransform rectTransform;
     private Vector3 initialScale;
     private Vector3 targetScale;
     private bool hovered;
     private bool locked;
+
+    private readonly Dictionary<Transform, Vector3> texts = new Dictionary<Transform, Vector3>();
 
     public bool Locked => locked;
 
@@ -21,6 +26,10 @@ public class RectScaleOnHover : MonoBehaviour, IPointerEnterHandler, IPointerExi
         rectTransform = GetComponent<RectTransform>();
         initialScale = rectTransform.localScale;
         targetScale = initialScale;
+
+        foreach (Transform child in transform)
+            if (child.GetComponent<TMP_Text>() != null)
+                texts[child] = child.localScale;
     }
 
     private void OnDisable()
@@ -29,21 +38,38 @@ public class RectScaleOnHover : MonoBehaviour, IPointerEnterHandler, IPointerExi
 
         hovered = false;
         targetScale = initialScale;
-        rectTransform.localScale = initialScale;
+        ApplyScale(initialScale);
     }
 
     private void Update()
     {
         if (speed <= 0f)
         {
-            rectTransform.localScale = targetScale;
+            ApplyScale(targetScale);
             return;
         }
 
-        rectTransform.localScale = Vector3.Lerp(
+        ApplyScale(Vector3.Lerp(
             rectTransform.localScale,
             targetScale,
-            speed * Time.unscaledDeltaTime);
+            speed * Time.unscaledDeltaTime));
+    }
+
+    private void ApplyScale(Vector3 scale)
+    {
+        rectTransform.localScale = scale;
+
+        if (!keepTextSize || scale.x == 0f || scale.y == 0f) return;
+
+        foreach (KeyValuePair<Transform, Vector3> text in texts)
+        {
+            if (text.Key == null) continue;
+
+            text.Key.localScale = new Vector3(
+                text.Value.x * initialScale.x / scale.x,
+                text.Value.y * initialScale.y / scale.y,
+                text.Value.z);
+        }
     }
 
     public void SetLocked(bool value)

@@ -13,7 +13,7 @@ public class LauncherRestart : MonoBehaviour
 
     public void RestartApplication()
     {
-        Debug.Log("Redémarrage de l'application...");
+        Debug.Log("Restarting...");
         KillAndRestart();
     }
 
@@ -21,7 +21,7 @@ public class LauncherRestart : MonoBehaviour
     {
         try
         {
-            string exePath = Path.Combine(Path.GetDirectoryName(Application.dataPath), "Archipelago Setup Tool.exe");
+            string exePath = Path.Combine(Path.GetDirectoryName(Application.dataPath), "CT Speedrun Launcher.exe");
             
             if (File.Exists(exePath))
             {
@@ -30,14 +30,14 @@ public class LauncherRestart : MonoBehaviour
             }
             else
             {
-                exePath = "Archipelago Setup Tool.exe";
+                exePath = "CT Speedrun Launcher.exe";
                 if (File.Exists(exePath))
                 {
                     Process.Start(exePath);
                 }
                 else
                 {
-                    Debug.LogError($"Impossible de trouver l'exécutable");
+                    Debug.LogError($"Could not find the exe");
                     return;
                 }
             }

@@ -6,28 +6,9 @@ using Debug = UnityEngine.Debug;
 public class LauncherForceClose : MonoBehaviour
 {
 #if UNITY_STANDALONE_WIN && !UNITY_EDITOR
-    void Awake()
-    {
-        Application.wantsToQuit += OnWantsToQuit;
-    }
-
-    void OnDestroy()
-    {
-        Application.wantsToQuit -= OnWantsToQuit;
-    }
-
-    bool OnWantsToQuit()
-    {
-        KillLauncher();
-        return true;
-    }
-
+    // Called only when the quit is accepted: if LaunchManager refuses it
+    // (game running), this is not called and the launcher stays alive.
     void OnApplicationQuit()
-    {
-        KillLauncher();
-    }
-
-    void KillLauncher()
     {
         try
         {
@@ -46,8 +27,5 @@ public class LauncherForceClose : MonoBehaviour
             }
         }
     }
-#else
-    void Awake() { }
-    void OnApplicationQuit() { }
 #endif
 }
