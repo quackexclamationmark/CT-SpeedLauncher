@@ -1,6 +1,7 @@
 {
     "1.12.15": [
         "latest",
+        "splashSkip: true",
         "trainer: https://github.com/w0uFF/w0uFF-Together/releases/download/dev-38-1/d3d12.dll",
         "bhopJnKProd: https://github.com/w0uFF/w0uFF-Together/releases/download/dev-38-1/JnkProd-BHop_P.pak",
         "bhopGPT: https://github.com/w0uFF/w0uFF-Together/releases/download/dev-38-1/ChainedTogether-BHop-Strict-Revert-GPT-v03_P.pak",
